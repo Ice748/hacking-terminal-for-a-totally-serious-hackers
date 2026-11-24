@@ -1,3 +1,12 @@
+> [!WARNING]  
+> This repository is currently ***archived***.  
+> That's because of the difficulty of this project,  
+> you see, I'm not a professional developer and I'm not good at `C` and `raylib`.
+>   
+> But **don't worry**! When I learn more in `C` I'll **unarchive** this project and continue the work.
+
+---
+
 <div align="center">
 
 # hacking terminal<br>for a totally serious hackers
@@ -33,9 +42,9 @@ The screenshots section is
 ## How to build
 1. Make sure you have any of the **C** compilers and **raylib** installed on you computer.  
    (for example, I use `gcc` compiler)
-3. Download the repository source code ***or*** just clone it.
-4. Open the repository folder.
-5. Run this command:  
+2. Download the repository source code ***or*** just clone it.
+3. Open the repository folder.
+4. Run this command:  
    **For Windows**: `gcc src/*.c -o htfatsh.exe -Iincludes -lraylib -lopengl32 -lgdi32 -lwinmm`  
    **For Linux**: `gcc main.c -o htfatsh -Iincludes -lraylib -lGL -lm -lpthread -ldl -lrt -lX11`  
    **For macOS**: `gcc main.c -o htfatsh -Iincludes -lraylib -framework OpenGL -framework Cocoa -framework IOKit -framework CoreVideo`
